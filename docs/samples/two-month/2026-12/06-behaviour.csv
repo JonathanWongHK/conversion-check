@@ -1,0 +1,124 @@
+﻿Project name,Simulation Store
+Date range,2026-12-01 - 2026-12-31
+
+
+Device:,All
+
+Metric,Sessions
+,Total sessions,120000
+,Total sessions,120000
+
+Metric,Pages per session
+,Simulation 2,21
+
+Metric,Scroll depth
+,Simulation 2,24
+
+Metric,Active time spent
+,Simulation 2,27
+,Simulation 2,28
+
+Metric,Users overview
+,Simulation 2,31
+,Simulation 2,32
+,Simulation 2,33
+
+Metric,Insights,No. of sessions,% of sessions
+,Quick backs,36,3.0%
+,Excessive scrolling,37,1.0%
+,Rage clicks,38,2.0%
+,Dead clicks,39,3.0%
+
+Metric,Browsers,No. of sessions,% of sessions
+,Simulation 2,42,3.0%
+,Simulation 2,43,1.0%
+,Simulation 2,44,2.0%
+,Simulation 2,45,3.0%
+,Simulation 2,46,1.0%
+,Simulation 2,47,2.0%
+,Simulation 2,48,3.0%
+,Simulation 2,49,1.0%
+,Simulation 2,50,2.0%
+,Simulation 2,51,3.0%
+,Simulation 2,52,1.0%
+,Simulation 2,53,2.0%
+,Simulation 2,54,3.0%
+,Simulation 2,55,1.0%
+,Simulation 2,56,2.0%
+
+Metric,Top pages,No. of sessions
+,https://example.invalid/products/sim-item-02,59
+,https://example.invalid/products/sim-item-03,10
+,https://example.invalid/products/sim-item-04,11
+,https://example.invalid/products/sim-item-05,12
+,https://example.invalid/products/sim-item-06,13
+,https://example.invalid/products/sim-item-07,14
+,https://example.invalid/products/sim-item-08,15
+,https://example.invalid/products/sim-item-09,16
+,https://example.invalid/products/sim-item-10,17
+,https://example.invalid/products/sim-item-11,18
+,https://example.invalid/products/sim-item-12,19
+,https://example.invalid/products/sim-item-13,20
+
+Metric,Smart events,No. of sessions,% of sessions
+,Simulation 2,23,1.0%
+,Simulation 2,24,2.0%
+,Simulation 2,25,3.0%
+,Simulation 2,26,1.0%
+,Simulation 2,27,2.0%
+,Simulation 2,28,3.0%
+,Simulation 2,29,1.0%
+,Simulation 2,30,2.0%
+,Simulation 2,31,3.0%
+,Simulation 2,32,1.0%
+,Simulation 2,33,2.0%
+,Simulation 2,34,3.0%
+,Simulation 2,35,1.0%
+,Simulation 2,36,2.0%
+,Simulation 2,37,3.0%
+,Simulation 2,38,1.0%
+,Simulation 2,39,2.0%
+,Simulation 2,40,3.0%
+,Simulation 2,41,1.0%
+,Simulation 2,42,2.0%
+,Simulation 2,43,3.0%
+,Simulation 2,44,1.0%
+
+Metric,Referrer,No. of sessions
+,Simulation 2,47
+,Simulation 2,48
+,Simulation 2,49
+,Simulation 2,50
+,Simulation 2,51
+,Simulation 2,52
+,Simulation 2,53
+,Simulation 2,54
+,Simulation 2,55
+,Simulation 2,56
+,Simulation 2,57
+,Simulation 2,58
+
+Metric,JavaScript errors
+,Simulation 2
+,Simulation 2,12
+,,13,2.0%
+,Simulation 2,14,3.0%
+,Simulation 2,15,1.0%
+,Simulation 2,16,2.0%
+,Simulation 2,17,3.0%
+,Simulation 2,18,1.0%
+
+Metric,Performance overview
+,Simulation 2,21
+,Simulation 2,22
+,Simulation 2,23
+,Simulation 2,24
+
+Metric,Bot traffic
+bot traffic,2
+bot traffic,3
+bot traffic,4
+bot traffic,5
+bot traffic,6
+bot traffic,7
+bot traffic,Simulation 2
